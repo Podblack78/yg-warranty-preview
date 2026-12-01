@@ -11,7 +11,13 @@
     <meta property="og:title" content="Yamaha XMAX Engine Warranty Singapore | $1,200/Year, Unlimited Mileage | Yellow Garage" />
     <meta property="og:description" content="$1,200 a year, unlimited mileage, 12 months of XMAX engine cover after a one-day inspection at Yellow Garage Singapore — with a replacement bike while yours is being repaired." />
     <meta property="og:url" content="https://yg-mu-ecommerce.pages.dev/xmax-engine-warranty/" />
-    <meta property="og:image" content="https://yg-mu-ecommerce.pages.dev/assets/hero-xmax.webp" />
+    <meta property="og:image" content="https://yg-mu-ecommerce.pages.dev/assets/xmax-hero-hq.jpg" />
+    <!-- XMAX bike photos (30 Nov 2026 — Gary: replace the repeated low-quality shots):
+         xmax-hero-hq.jpg (hero + OG) — Yamaha XMAX at night, Yamaha press photo via autoinfo.co.th, 2657x1890
+         xmax-profile-hq.webp (rebuild bike) — 2024 XMAX 300 Tech MAX side profile, 1000ps.at, 2000x1125, white studio background cut to transparent
+         xmax-poster-hq.jpg (video poster) — XMAX front 3/4, superbikemag.com (2024 XMAX Connected), 1920x1281, cut to transparent on black
+         xmax-detail-hq.jpg (beat-photo band) — XMAX rear 3/4, official Yamaha product library (productlibrary.yamaha-motor.co.jp), 1920x1080, cut to transparent on black
+         All four are local files in assets/ — no hotlinking, no AI bike photos. -->
     <meta property="og:image:alt" content="Yamaha XMAX scooter at Yellow Garage Singapore" />
     <link rel="icon" href="data:," />
     <title>Yamaha XMAX Engine Warranty Singapore | $1,200/Year, Unlimited Mileage | Yellow Garage</title>
@@ -87,6 +93,14 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Message Yellow Garage on WhatsApp at +65 8893 6008. The workshop will confirm a day for you to leave the bike in for the one-day inspection."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the YG Engine Protect Digital Platform?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The online home of your warranty — where your enrolment, warranty certificate, servicing record and claims are managed. Enrolment starts by booking your inspection on WhatsApp."
               }
             }
           ]
@@ -772,7 +786,7 @@
          the story is told by the lede, the price and the
          reassurance line around it. */
       .whero{position:relative;background:var(--dark);color:var(--on-dark);overflow:hidden}
-      .whero::before{content:"";position:absolute;inset:0;background:url(../assets/hero-xmax.webp) center calc(62% + var(--hp,0px))/cover no-repeat;animation:wheroZoom 1.8s var(--ease-out) both}
+      .whero::before{content:"";position:absolute;inset:0;background:url(../assets/xmax-hero-hq.jpg) center calc(62% + var(--hp,0px))/cover no-repeat;animation:wheroZoom 1.8s var(--ease-out) both}
       .whero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,9,.88) 22%,rgba(10,10,9,.45) 55%,rgba(10,10,9,.08) 82%),linear-gradient(to top,rgba(10,10,9,.78),transparent 55%)}
       .whero-in{position:relative;z-index:2;padding:clamp(3.4rem,9vh,6rem) 1.1rem clamp(3rem,8vh,5rem);display:flex;flex-direction:column;align-items:flex-start}
       .whero h1{font-size:clamp(2.5rem,8.5vw,5.1rem);line-height:.98;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1rem;max-width:14ch}
@@ -846,7 +860,7 @@
          icon (CSS backgrounds can't show one, but the ground
          must still be dark). */
       .beat-photo{background:var(--dark);color:var(--on-dark);min-height:94vh;min-height:94svh;display:flex;align-items:flex-end}
-      .beat-photo::before{content:"";position:absolute;inset:0;background:url(../assets/xmax.jpg) center 62%/cover no-repeat}
+      .beat-photo::before{content:"";position:absolute;inset:0;background:url(../assets/xmax-detail-hq.jpg) center 62%/cover no-repeat}
       .beat-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,9,.9) 8%,rgba(10,10,9,.35) 52%,rgba(10,10,9,.08))}
       .beat-photo .wrap{position:relative;z-index:2;width:100%}
 
@@ -875,6 +889,12 @@
       .tile h3{font-size:1.02rem;font-weight:800;text-transform:uppercase;margin:0;line-height:1.3}
       .beat-light .tile{border-color:var(--line);background:var(--bg-raise)}
       .beat-light .tile.no .mark{background:var(--ink);color:var(--yellow)}
+      /* YG Engine Protect Digital Platform: the tiles are dark
+         panels on a yellow beat, so their text must stay light —
+         the beat's black ink would be unreadable on them. */
+      .beat-yellow .tile{color:var(--on-dark)}
+      .platform-tiles .tile p{margin:0;font-size:.95rem;color:var(--on-dark-soft)}
+      .platform-tiles .tile .mark{font-size:.82rem}
 
       /* Servicing timeline: three rows, huge kilometre numerals. */
       .tline{margin-top:2.2rem;border-top:1px solid #333}
@@ -926,29 +946,31 @@
       .how-photo figcaption,.book-photo figcaption{margin-top:.6rem;font-size:.92rem;color:var(--ink-soft)}
       .beat-dark .book-photo figcaption{color:var(--on-dark-soft)}
 
-      /* ---------- scroll-driven rebuild (30 Nov 2026) ----------
-         The signature moment: the XMAX engine, taken apart by
-         scroll. The 8 covered engine parts fly out from their
-         anchors on the engine (data-ax/data-ay) to their slots at
-         the sides of the stage, on yellow leader lines that draw
-         in as each part lands — translateZ toward the viewer,
-         scale and rotateY, spread across the whole scrub (first
-         lands ~15%, last ~85%) so the stage fills progressively
-         and is never an empty black slab mid-scrub. Once landed a
-         pill stays landed. Typographic pills only: no close-up
-         photos of these engine parts exist, and the TMAX clutch
-         photos are explicitly NOT covered. On phones the pills sit
-         in a static two-column grid below the photo band as faint
-         ghosts that light up in place, and the stage stays
-         top-aligned so the last row is never pushed under the
-         phone's sticky bottom bar. Progress comes from the
-         runway's live bounding rect on a permanent rAF loop — the
-         same pattern as the shop hero scrub, so phone webviews
-         can't swallow it. Only transform + opacity are animated.
-         Visible by default: the part labels sit at their final
-         positions until JS drives them — a failed script shows the
-         finished bike with all eight parts labelled, never a
-         blank stage. */
+      /* ---------- scroll-driven rebuild (30 Nov 2026, v7) ----------
+         The signature moment, ported 1:1 from the shop hero's
+         exploded view: the XMAX comes apart by scroll. The six
+         accessory parts (CHIGEE display, mirror set, CVT drive,
+         Brembo caliper, rear shock, RCB grips) fly out from their
+         anchors on the bike to their slots on yellow leader lines,
+         then fold back home at the end of the scrub — the bike
+         comes apart, then back together. The 8 covered engine
+         parts left this section (they stay listed in the "What's
+         covered" tiles); the "PARTS LANDED n / 8" counter went
+         with them. The bike is a transparent cutout on black
+         (xmax-profile-hq.webp, object-fit:contain), so the whole
+         bike is always in frame and the anchors are stable at any
+         viewport: the media and the parts/lines layers are
+         bounded to the field above the headline block on desktop,
+         and to the 3:2 photo band on phones — the chips are
+         absolute over the photo on BOTH form factors, never in a
+         grid below it. Progress comes from the runway's live
+         bounding rect on a permanent rAF loop with a damped
+         follow (the shop hero's proven mechanism); chip final
+         positions are cached on load/resize, never read per
+         frame. Only transform + opacity are animated. Visible by
+         default: the chips sit at their final slots until JS
+         drives them — a failed script shows the finished bike
+         with all six parts labelled, never a blank stage. */
       .rebuild{background:var(--dark);color:var(--on-dark)}
       .rebuild-run{height:340vh;height:340svh;position:relative}
       .rebuild-stage{position:sticky;top:93px;height:calc(100vh - 93px);height:calc(100svh - 93px);overflow:hidden;display:flex;flex-direction:column;perspective:1400px}
@@ -957,34 +979,65 @@
          and its z-index puts it over the stage — the top row of
          part labels would otherwise be covered by it mid-scrub,
          the same overlap the shop hero guards against. */
-      .rebuild-media{position:absolute;inset:0;overflow:hidden;background:#0d0d0d}
-      .rebuild-media img{width:100%;height:100%;object-fit:cover;object-position:center 62%;will-change:transform,filter}
-      .rebuild-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,9,.85),transparent 40%),linear-gradient(to bottom,rgba(10,10,9,.3),transparent 26%);pointer-events:none}
-      /* The label field ends above the head block: the head is
-         ~320px tall and its kicker is its top edge, so labels
-         positioned to the stage's bottom edge used to sit under
-         it (label 04 "Cylinder Block" covered the kicker on
-         desktop). Bounding the field to 330px above the stage
-         bottom keeps every label clear of the kicker at any
-         viewport height. Phones use the static grid below, so
-         this only affects the desktop overlay. */
-      .rlabels{position:absolute;inset:0 0 330px 0;z-index:3;pointer-events:none;perspective:1100px}
-      .rlabel{position:absolute;display:flex;align-items:center;gap:.5rem;background:rgba(10,10,9,.88);border:1px solid rgba(237,227,54,.55);border-radius:999px;padding:.42rem .85rem .42rem .45rem;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark);white-space:nowrap;box-shadow:0 14px 30px rgba(0,0,0,.5);will-change:transform,opacity}
-      .rlabel .n{flex:none;width:1.5rem;height:1.5rem;border-radius:999px;background:var(--yellow);color:var(--yellow-ink);display:inline-flex;align-items:center;justify-content:center;font-family:ui-monospace,Menlo,monospace;font-size:.68rem;font-weight:700}
-      .rlabel[data-side="l"]{left:2.2%}
-      .rlabel[data-side="r"]{right:2.2%}
-      .rlabel[data-row="1"]{top:8%}
-      .rlabel[data-row="2"]{top:25%}
-      .rlabel[data-row="3"]{top:42%}
-      .rlabel[data-row="4"]{top:59%}
+      /* The media and the parts/lines layers end 270px above the
+         stage bottom, where the headline block lives (~250px tall
+         on desktop, so a 20px margin) — no chip or leader line
+         can ever sit under the headline. The bike is contained
+         (never cropped), so its anchors are stable. The lines
+         layer is an SVG — a replaced element — so it needs an
+         explicit height: with height:auto its intrinsic 2:1 ratio
+         (300x150 default, no viewBox in the markup) overrides the
+         bottom inset and stretches it to the full stage, putting
+         the anchor dots under the headline. */
+      .rebuild-media{position:absolute;inset:0 0 270px 0;overflow:hidden;background:#0d0d0d}
+      .rebuild-media img{width:100%;height:100%;object-fit:contain;will-change:transform,filter}
+      .rebuild-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,9,.6),transparent 30%),linear-gradient(to bottom,rgba(10,10,9,.25),transparent 22%);pointer-events:none}
+      /* Leader lines + part chips: the shop hero's layers, scoped
+         to the rebuild field. The SVG and the chip layer share one
+         box, so anchor % and chip centres are in the same
+         coordinate space. Chips are visible by default (opacity 1)
+         so a failed script still shows the finished state. The
+         field is ~437px tall on a desktop stage, so the chips are
+         smaller than the shop's (150px, 80px photos) and the three
+         rows sit 30% apart — three 170px shop chips would overlap
+         each other in this field. */
+      .rebuild .xlines{display:block;position:absolute;top:0;left:0;width:100%;height:calc(100% - 270px);z-index:1;pointer-events:none}
+      .rebuild .xlines line{stroke:var(--yellow);stroke-width:1.5}
+      .rebuild .xlines circle{fill:var(--yellow)}
+      .rebuild .xparts{position:absolute;inset:0 0 270px 0;z-index:2;pointer-events:none;perspective:1100px}
+      .rebuild .xpart{position:absolute;width:150px;opacity:1;transform:translate(-50%,-50%);background:rgba(10,10,10,.86);border:1px solid rgba(237,227,54,.5);border-radius:12px;padding:.5rem;box-shadow:0 18px 36px rgba(0,0,0,.5);will-change:transform,opacity}
+      /* Part-chip photos get an explicit height, never aspect-ratio
+         alone: with width:100% + aspect-ratio and no height, the used
+         height of these images resolved against the full stage height
+         in the phone/desktop webviews this page ships to, stretching
+         every chip into a viewport-tall strip (the shop hero's bug). */
+      .rebuild .xpart img{width:100%;height:80px;aspect-ratio:4/3;object-fit:contain;border-radius:7px;background:#fff}
+      .rebuild .xpart .xl{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:.45rem;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--on-dark);white-space:nowrap}
+      .rebuild .xpart .xl b{color:var(--yellow);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.72rem;font-weight:400}
+      .rebuild .xpart[data-part="chigee"]{left:13%;top:16%}
+      .rebuild .xpart[data-part="mirror"]{left:86%;top:16%}
+      .rebuild .xpart[data-part="cvt"]{left:10.5%;top:46%}
+      .rebuild .xpart[data-part="brembo"]{left:89.5%;top:46%}
+      .rebuild .xpart[data-part="shock"]{left:25%;top:76%}
+      .rebuild .xpart[data-part="grips"]{left:75%;top:76%}
+      @media (max-width:1000px){
+        .rebuild .xpart{width:130px}
+        .rebuild .xpart img{height:72px}
+        .rebuild .xpart[data-part="cvt"]{left:11.5%}
+        .rebuild .xpart[data-part="brembo"]{left:88.5%}
+      }
+      /* Short desktop windows: the field shrinks with the viewport,
+         so the chips shrink too — three rows must still fit. */
+      @media (min-width:701px) and (max-height:750px){
+        .rebuild .xpart{width:120px}
+        .rebuild .xpart img{height:60px}
+      }
       .rebuild-head{position:absolute;left:0;right:0;bottom:0;z-index:4}
       .rebuild-head .wrap{padding-top:1.2rem;padding-bottom:1.5rem}
       .rebuild-head .kicker{color:var(--on-dark-soft)}
       .rebuild-head h2{font-size:clamp(1.9rem,5.4vw,3.4rem);font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.015em;margin:.5rem 0 .5rem;max-width:16ch}
       .rebuild-head h2 .yl{color:var(--yellow)}
       .rebuild-head p{margin:0;color:var(--on-dark-soft);max-width:34rem;font-size:1rem}
-      .rebuild-count{margin-top:.85rem;font-family:ui-monospace,Menlo,monospace;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow)}
-      .rebuild-count b{color:var(--on-dark)}
       /* ---------- video, right after the hero ----------
          The real timelapse, first thing after the opening
          screen, full-bleed edge to edge — the motion is
@@ -1023,26 +1076,40 @@
         .rebuild-head{position:static}
         .rebuild-head .wrap{padding-top:1rem;padding-bottom:0}
         .rebuild-head h2{font-size:1.75rem}
-        .rlabels{position:static;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.9rem 1.1rem 1rem}
-        .rlabel{position:static;font-size:.72rem;letter-spacing:.05em;padding:.38rem .65rem .38rem .38rem;white-space:normal;line-height:1.2}
-        .rlabel .n{width:1.35rem;height:1.35rem}
+        /* The exploded view is scoped to the photo band: the
+           lines and chips layers are the same 3:2 box as the
+           media, starting at its top edge — the chips fly out
+           OVER the bike photo, never in a grid below it. The
+           dead shop-hero rule hides .xlines on phones; the
+           rebuild's higher-specificity rule restores it. */
+        .rebuild .xlines,.rebuild .xparts{top:0;left:0;right:0;bottom:auto;height:auto;aspect-ratio:3/2;display:block}
+        .rebuild .xpart{width:26vw;padding:.35rem;border-radius:10px}
+        .rebuild .xpart img{height:13vw}
+        .rebuild .xpart .xl{font-size:.52rem;letter-spacing:.03em;margin-top:.3rem}
+        .rebuild .xpart .xl b{font-size:.52rem}
+        .rebuild .xpart[data-part="chigee"]{left:15%;top:20.5%}
+        .rebuild .xpart[data-part="mirror"]{left:83%;top:20.5%}
+        .rebuild .xpart[data-part="cvt"]{left:15%;top:50.5%}
+        .rebuild .xpart[data-part="brembo"]{left:83%;top:50.5%}
+        .rebuild .xpart[data-part="shock"]{left:26%;top:80.5%}
+        .rebuild .xpart[data-part="grips"]{left:74%;top:80.5%}
         .hero-video h2{font-size:1.75rem}
       }
       @media (max-width:700px) and (max-height:740px){
         .rebuild-head h2{font-size:1.5rem}
         .rebuild-head p{font-size:.94rem}
-        .rlabel{font-size:.64rem;padding:.3rem .55rem .3rem .32rem}
-        .rlabels{gap:.4rem;padding:.7rem 1.1rem 1.2rem}
+        .rebuild .xpart{width:24vw}
+        .rebuild .xpart img{height:12vw}
       }
       @media (prefers-reduced-motion: reduce){
         .rebuild-run{height:auto}
         .rebuild-stage{position:relative;top:auto;height:auto}
         .rebuild-media{position:relative;aspect-ratio:16/9}
-        .xlines{display:none}
+        .rebuild .xlines{display:none}
         .rebuild-head{position:static}
         .rebuild-head .wrap{padding-bottom:1.5rem}
-        .rlabels{position:static;display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;padding:0 1.1rem 1.5rem}
-        .rlabel{position:static}
+        .rebuild .xparts{position:static;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:0 1.1rem 1.5rem}
+        .rebuild .xpart{position:static;width:auto;opacity:1;transform:none}
       }
       /* Workshop band: portrait photo of the illuminated sign.
          The sign sits at the top of the frame, so the background
@@ -1061,7 +1128,7 @@
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
           </button>
         </div>
-        <a class="wordmark" href="https://yg-mu-ecommerce.pages.dev/" aria-label="Yellow Garage shop — back to home">
+        <a class="wordmark" href="../" aria-label="Yellow Garage shop — back to home">
           <img src="../assets/logo-header.jpg" alt="Yellow Garage" width="1066" height="617" onerror="this.remove();document.getElementById('wordmarkText').hidden=false" />
           <span class="wordmark-text" id="wordmarkText" hidden><b>Yellow</b> Garage</span>
         </a>
@@ -1071,9 +1138,9 @@
       </div>
       <div class="menu-panel" id="menuPanel" hidden>
         <nav aria-label="Menu">
-          <a href="https://yg-mu-ecommerce.pages.dev/">Shop home <span class="ext">Parts for Aerox · NMAX · XMAX</span></a>
-          <a href="https://yg-mu-ecommerce.pages.dev/#rides">Shop by ride <span class="ext">Aerox · NMAX · XMAX</span></a>
-          <a href="https://yg-mu-ecommerce.pages.dev/#shop">Parts shelf <span class="ext">Search &amp; filter</span></a>
+          <a href="../">Shop home <span class="ext">Parts for Aerox · NMAX · XMAX</span></a>
+          <a href="../#rides">Shop by ride <span class="ext">Aerox · NMAX · XMAX</span></a>
+          <a href="../#shop">Parts shelf <span class="ext">Search &amp; filter</span></a>
           <a href="#top" aria-current="page">XMAX Engine Warranty <span class="ext">$1,200/year · Unlimited mileage</span></a>
           <a href="https://yellow-garage-review.garyoh17.workers.dev" target="_blank" rel="noopener">Main website <span class="ext">Homepage &amp; reviews ↗</span></a>
           <a href="https://wa.me/6588936008" target="_blank" rel="noopener">WhatsApp the shop <span class="ext">+65 8893 6008</span></a>
@@ -1110,7 +1177,7 @@
         </div>
       </div>
       <div class="rebuild-video">
-        <video id="rebuildVideo" src="../assets/technician-rebuild-timelapse.mp4" poster="../assets/technician-finished-bike.jpg" muted loop playsinline autoplay preload="auto" controls width="1280" height="720"></video>
+        <video id="rebuildVideo" src="../assets/technician-rebuild-timelapse.mp4" poster="../assets/xmax-poster-hq.jpg" muted loop playsinline autoplay preload="auto" controls width="1280" height="720"></video>
         <button class="vid-play" id="vidPlay" type="button" aria-label="Play the rebuild video"><span class="vp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="vp-t">Watch the rebuild</span></button>
       </div>
       <div class="wrap">
@@ -1124,25 +1191,22 @@
     <section class="rebuild" id="rebuild" aria-label="Watch the bike come apart and back together">
       <div class="rebuild-run" id="rebuildRun">
         <div class="rebuild-stage" id="rebuildStage">
-          <div class="rebuild-media"><img id="rebuildImg" src="../assets/hero-xmax.webp" alt="Yamaha XMAX scooter" width="1200" height="675" fetchpriority="high" /></div>
+          <div class="rebuild-media"><img id="rebuildImg" src="../assets/xmax-profile-hq.webp" alt="Yamaha XMAX scooter, side profile" width="2000" height="1125" fetchpriority="high" /></div>
           <svg class="xlines" id="xlines" aria-hidden="true"></svg>
+          <div class="xparts" id="xparts" aria-hidden="true">
+            <div class="xpart" data-part="chigee" data-ax="60" data-ay="33" data-mx="67" data-my="35"><img src="../assets/chigee-sq.jpg" alt="" width="842" height="842" /><div class="xl"><span>Smart display</span><b>01</b></div></div>
+            <div class="xpart" data-part="mirror" data-ax="62" data-ay="26" data-mx="70" data-my="30"><img src="../assets/mirror-sq.jpg" alt="" width="754" height="754" /><div class="xl"><span>Mirror set</span><b>02</b></div></div>
+            <div class="xpart" data-part="cvt" data-ax="47" data-ay="71" data-mx="45" data-my="68"><img src="../assets/cvt-sq.jpg" alt="" width="946" height="946" /><div class="xl"><span>CVT drive</span><b>03</b></div></div>
+            <div class="xpart" data-part="brembo" data-ax="66" data-ay="74" data-mx="76" data-my="70"><img src="../assets/brembo-sq.jpg" alt="" width="1200" height="1200" /><div class="xl"><span>Brembo caliper</span><b>04</b></div></div>
+            <div class="xpart" data-part="shock" data-ax="37" data-ay="57" data-mx="28" data-my="56"><img src="../assets/shock-sq.jpg" alt="" width="1058" height="1058" /><div class="xl"><span>Rear shock</span><b>05</b></div></div>
+            <div class="xpart" data-part="grips" data-ax="59" data-ay="34" data-mx="65" data-my="36"><img src="../assets/rcb-sq.jpg" alt="" width="872" height="872" /><div class="xl"><span>RCB grips</span><b>06</b></div></div>
+          </div>
           <div class="rebuild-head">
             <div class="wrap">
               <div class="kicker">The rebuild</div>
               <h2>Every part. <span class="yl">Back where it belongs.</span></h2>
-              <p>Scroll — the bike comes apart, then back together. The eight engine parts this warranty covers, landing one by one.</p>
-              <div class="rebuild-count" id="rebuildCount">Parts landed — <b>0 / 8</b></div>
+              <p>Scroll — the bike comes apart, then back together. Six parts out on the lines, then home again.</p>
             </div>
-          </div>
-          <div class="rlabels" id="rlabels">
-            <span class="rlabel" data-side="l" data-row="1" data-ax="50" data-ay="60"><span class="n">01</span>Crankshaft</span>
-            <span class="rlabel" data-side="l" data-row="2" data-ax="45" data-ay="68"><span class="n">02</span>Oil pump</span>
-            <span class="rlabel" data-side="l" data-row="3" data-ax="57" data-ay="66"><span class="n">03</span>Water pump</span>
-            <span class="rlabel" data-side="l" data-row="4" data-ax="52" data-ay="50"><span class="n">04</span>Cylinder block</span>
-            <span class="rlabel" data-side="r" data-row="1" data-ax="54" data-ay="43"><span class="n">05</span>Piston</span>
-            <span class="rlabel" data-side="r" data-row="2" data-ax="55" data-ay="36"><span class="n">06</span>Cylinder head</span>
-            <span class="rlabel" data-side="r" data-row="3" data-ax="59" data-ay="30"><span class="n">07</span>Intake &amp; exhaust valves</span>
-            <span class="rlabel" data-side="r" data-row="4" data-ax="47" data-ay="55"><span class="n">08</span>Engine gaskets</span>
           </div>
         </div>
       </div>
@@ -1355,11 +1419,32 @@
         </div>
       </section>
 
-      <!-- BEAT 11 — BOOK IT -->
+      <!-- BEAT 11 — YG ENGINE PROTECT DIGITAL PLATFORM -->
+      <section class="beat beat-yellow platform">
+        <div class="wrap">
+          <div class="reveal">
+            <div class="kicker">11 / YG Engine Protect Digital Platform</div>
+            <h2>Your warranty, <span class="yl">online.</span></h2>
+            <p class="sub">One place for your enrolment, warranty certificate, servicing record and claims.</p>
+            <div class="tiles platform-tiles">
+              <div class="tile"><span class="mark" aria-hidden="true">01</span><h3>Online enrolment</h3><p>Sign up online.</p></div>
+              <div class="tile"><span class="mark" aria-hidden="true">02</span><h3>Warranty certificates</h3><p>Your certificate, digital.</p></div>
+              <div class="tile"><span class="mark" aria-hidden="true">03</span><h3>Servicing compliance</h3><p>Your services, tracked.</p></div>
+              <div class="tile"><span class="mark" aria-hidden="true">04</span><h3>Claim management</h3><p>Your claims, managed.</p></div>
+            </div>
+            <div class="beat-cta">
+              <a class="btn btn-ghost" href="https://wa.me/6588936008?text=Hi%20Yellow%20Garage!%20I%27d%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20the%20Yamaha%20XMAX%20Engine%20Warranty%20Program." target="_blank" rel="noopener">Book your inspection</a>
+              <span class="micro">Enrolment starts with your inspection booking.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 12 — BOOK IT -->
       <section class="beat beat-dark" id="book">
         <div class="wrap">
           <div class="reveal">
-            <div class="kicker">11 / Book it</div>
+            <div class="kicker">12 / Book it</div>
             <h2>One message. <span class="yl">That's it.</span></h2>
             <p class="sub">WhatsApp us. Book a day. Leave the bike. Nothing to pay until it passes.</p>
             <div class="beat-cta">
@@ -1388,7 +1473,7 @@
         </div>
       </section>
 
-      <!-- FAQ — compact, 5 questions -->
+      <!-- FAQ — compact, 6 questions -->
       <section class="beat beat-light" style="padding-top:0">
         <div class="wrap">
           <div class="reveal">
@@ -1414,6 +1499,10 @@
               <details class="pd-acc">
                 <summary>How do I book the inspection?</summary>
                 <div class="pd-acc-bd"><p>Message Yellow Garage on WhatsApp at +65 8893 6008. The workshop confirms a day for you to leave the bike in.</p></div>
+              </details>
+              <details class="pd-acc">
+                <summary>What is the YG Engine Protect Digital Platform?</summary>
+                <div class="pd-acc-bd"><p>The online home of your warranty — where your enrolment, warranty certificate, servicing record and claims are managed. Enrolment starts by booking your inspection on WhatsApp.</p></div>
               </details>
             </div>
           </div>
@@ -1468,11 +1557,11 @@
           <div>
             <div class="brand" style="font-size:.85rem;letter-spacing:.14em">Shop</div>
             <ul>
-              <li><a href="https://yg-mu-ecommerce.pages.dev/">Shop home</a></li>
-              <li><a href="https://yg-mu-ecommerce.pages.dev/#rides">Shop by ride</a></li>
-              <li><a href="https://yg-mu-ecommerce.pages.dev/#shop">Parts shelf</a></li>
-              <li><a href="https://yg-mu-ecommerce.pages.dev/xmax-engine-warranty/">XMAX Engine Warranty</a></li>
-              <li><a href="https://yg-mu-ecommerce.pages.dev/#club">YG Rider Club rewards</a></li>
+              <li><a href="../">Shop home</a></li>
+              <li><a href="../#rides">Shop by ride</a></li>
+              <li><a href="../#shop">Parts shelf</a></li>
+              <li><a href="./">XMAX Engine Warranty</a></li>
+              <li><a href="../#club">YG Rider Club rewards</a></li>
             </ul>
           </div>
           <div>
@@ -1614,27 +1703,31 @@
         }, 1500);
 
         /* ---------- rebuild exploded view (scroll-scrubbed) ----------
-           The eight covered ENGINE parts are the flying parts:
-           each pill flies out from its anchor on the engine
-           (data-ax/data-ay) to its slot at the side of the stage,
-           on a yellow leader line that draws in as it lands.
-           Typographic pills only — no close-up photos of these
-           engine parts exist, and the TMAX clutch photos in the
-           assets are explicitly NOT covered, so no photo may stand
-           in for one. Once landed a pill STAYS landed; it only
-           folds back if the reader scrolls back up. Transform-only
-           — no canvas redraw, no per-frame image swaps.
+           The six ACCESSORY parts are the flying parts — the shop
+           hero's exploded view, ported 1:1: each chip flies out
+           from its anchor on the bike (data-ax/data-ay on desktop,
+           data-mx/data-my on phones, calibrated for the contained
+           cutout) to its slot on a yellow leader line that draws
+           in as it lands, then folds back home at the end of the
+           scrub (p 0.70–0.95) — the bike comes apart, then back
+           together. The 8 covered engine parts left this section;
+           the counter went with them. Chips carry their square
+           photos; the deeper 3D feel is kept (translateZ +
+           rotateY staging, bike tilt). The chips are absolute
+           over the photo band on BOTH form factors — never a grid
+           below it.
 
-           Same drivers as the shop: progress from the runway's LIVE
-           rect on a permanent rAF loop (phone webviews can't swallow
-           it), damped follow (24% per frame) so coarse scroll jumps
-           glide instead of lurching. Reduced motion: no loop — the
-           labels sit at their final positions (CSS hides .xlines). */
+           Same drivers as the shop: progress from the runway's
+           LIVE rect on a permanent rAF loop (phone webviews can't
+           swallow it), damped follow (24% per frame) so coarse
+           scroll jumps glide instead of lurching. Chip final
+           centres are cached on load/resize — the scroll loop
+           never reads layout. Only transform + opacity are
+           animated. Reduced motion: no loop — the chips sit at
+           their final slots (CSS hides .xlines). */
         var rebuildRun = document.getElementById("rebuildRun");
         var rebuildStage = document.getElementById("rebuildStage");
         var rebuildImg = document.getElementById("rebuildImg");
-        var rebuildCount = document.getElementById("rebuildCount");
-        var rlabels = Array.prototype.slice.call(document.querySelectorAll(".rlabel"));
         var xsvg = document.getElementById("xlines");
         var SVGNS = "http://www.w3.org/2000/svg";
         function clamp01(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
@@ -1659,19 +1752,30 @@
           };
         }
         var easeArrival = makeEase(0.16, 1, 0.3, 1);
-        /* One leader line + anchor dot per covered part, built
-           once and driven by the scrub. */
-        var rlabelFly = rlabels.map(function(lb, i){
+        /* One leader line + anchor dot per part, built once and
+           driven by the scrub. Final chip centres are cached (the
+           chips are translate(-50%,-50%), so the centre is the
+           layout position plus half the size) and refreshed on
+           load/resize/orientation — the frame loop never reads
+           layout. */
+        var xparts = Array.prototype.slice.call(document.querySelectorAll(".rebuild .xpart")).map(function(el, i){
           var line = document.createElementNS(SVGNS, "line");
           var dot = document.createElementNS(SVGNS, "circle");
           dot.setAttribute("r", "3.5"); dot.setAttribute("fill-opacity", "0");
           if(xsvg){ xsvg.appendChild(line); xsvg.appendChild(dot); }
-          return { el: lb, line: line, dot: dot,
-                   ax: parseFloat(lb.getAttribute("data-ax")) / 100,
-                   ay: parseFloat(lb.getAttribute("data-ay")) / 100,
-                   start: 0.10 + i * 0.10 };
+          return { el: el, line: line, dot: dot, cx: 0, cy: 0,
+                   ax: parseFloat(el.getAttribute("data-ax")) / 100,
+                   ay: parseFloat(el.getAttribute("data-ay")) / 100,
+                   mx: parseFloat(el.getAttribute("data-mx")) / 100,
+                   my: parseFloat(el.getAttribute("data-my")) / 100,
+                   start: 0.05 + i * 0.055 };
         });
-        var rebuildLanded = -1;
+        function cacheChipCentres(){
+          xparts.forEach(function(pt){
+            pt.cx = pt.el.offsetLeft + pt.el.offsetWidth / 2;
+            pt.cy = pt.el.offsetTop + pt.el.offsetHeight / 2;
+          });
+        }
         var lastExplodeP = -1;
         var displayP = 0;
         function updateExplode(){
@@ -1693,95 +1797,54 @@
           var W = xsvg ? xsvg.clientWidth : 0, H = xsvg ? xsvg.clientHeight : 0;
           if(xsvg){ xsvg.setAttribute("viewBox", "0 0 " + W + " " + H); }
           var wide = rebuildStage ? rebuildStage.clientWidth > 700 : true;
-          var isPhone = window.innerWidth <= 700;
-          var ghost = isPhone ? 0.14 : 0;
-          /* out: the engine comes apart (p 0.05–0.5). settle: the
-             mean landing progress of the eight pills. The bike
-             dims, scales down and tilts a touch while the parts
-             are out, and settles bright and whole as they land. */
-          var out = easeArrival(clamp01((p - 0.05) / 0.45));
-          /* Landings spread across the whole scrub (first ~15%,
-             last ~85%) so the stage fills progressively instead of
-             sitting empty black until the end; the counter counts
-             fully landed pills. On phones the not-yet-landed pills
-             rest as faint ghosts at their final grid positions
-             (opacity .14, no transform), so the grid is never a
-             blank slab. On desktop the ghosts stay off (opacity 0)
-             and the pills fly in from the engine. */
-          var landed = 0, lpSum = 0;
-          rlabelFly.forEach(function(pt){
-            var lb = pt.el;
-            var lp = Math.min(1, Math.max(0, (p - pt.start) / 0.05));
-            lp = lp * lp * (3 - 2 * lp);
-            lpSum += lp;
-            if(lp >= 1) landed++;
-            var side = lb.getAttribute("data-side") === "r" ? 1 : -1;
-            var k = 1 - lp;
-            if(wide){
-              /* Fly-out: at lp=0 the pill sits on its engine
-                 anchor, small and pushed toward the viewer; it
-                 travels to its slot, flattening and growing as it
-                 lands, and stays there. Opacity ramps faster than
-                 the travel so the pill reads as a solid object
-                 through most of its flight. */
-              var slotCX = lb.offsetLeft + lb.offsetWidth / 2;
-              var slotCY = lb.offsetTop + lb.offsetHeight / 2;
-              var axp = pt.ax * W, ayp = pt.ay * H;
-              var dx = (axp - slotCX) * k, dy = (ayp - slotCY) * k;
-              lb.style.opacity = Math.min(1, lp * 2.2).toFixed(3);
-              lb.style.transform = "translate3d(" + dx.toFixed(1) + "px," + dy.toFixed(1) + "px," + Math.round(340 * k) + "px) rotateY(" + Math.round(side * -18 * k) + "deg) scale(" + (0.25 + 0.75 * lp).toFixed(3) + ")";
-              /* Leader line: anchor -> pill centre, drawing in as
-                 the pill lands; at full strength once landed. */
-              var ex = slotCX + dx, ey = slotCY + dy;
-              var len = Math.sqrt((ex - axp) * (ex - axp) + (ey - ayp) * (ey - ayp));
-              pt.line.setAttribute("x1", axp.toFixed(1)); pt.line.setAttribute("y1", ayp.toFixed(1));
-              pt.line.setAttribute("x2", ex.toFixed(1)); pt.line.setAttribute("y2", ey.toFixed(1));
-              pt.line.setAttribute("stroke-dasharray", len.toFixed(1));
-              pt.line.setAttribute("stroke-dashoffset", (len * (1 - lp)).toFixed(1));
-              pt.line.setAttribute("stroke-opacity", String(0.55 * lp));
-              pt.dot.setAttribute("cx", axp.toFixed(1)); pt.dot.setAttribute("cy", ayp.toFixed(1));
-              pt.dot.setAttribute("fill-opacity", String(lp));
-            } else {
-              /* Phones: the pills live in a static grid below the
-                 photo band — no fly-out, no lines; they light up
-                 in place from their ghost slots. */
-              lb.style.opacity = (ghost + (1 - ghost) * lp).toFixed(3);
-              if(lp <= 0){
-                lb.style.transform = "";
-              } else {
-                lb.style.transform = "translate3d(" + Math.round(side * 46 * k) + "px," + Math.round(14 * k) + "px," + Math.round(260 * k) + "px) rotateY(" + Math.round(side * -14 * k) + "deg)";
-              }
-              pt.line.setAttribute("stroke-opacity", "0");
-              pt.dot.setAttribute("fill-opacity", "0");
-            }
+          /* out: the bike comes apart (p 0.05–0.55). fold: the parts
+             come home again (p 0.70–0.95). The bike dims, scales down
+             and tilts a touch while the parts are out, and settles
+             bright and whole as they land. */
+          var out = clamp01((p - 0.05) / 0.5);
+          var fold = 1 - clamp01((p - 0.70) / 0.25);
+          var ef = easeArrival(out) * fold;
+          xparts.forEach(function(pt, i){
+            var local = clamp01((p - pt.start) / 0.5);
+            var e = easeArrival(local) * fold;
+            var cx = pt.cx, cy = pt.cy;
+            var axp = (wide ? pt.ax : pt.mx) * W, ayp = (wide ? pt.ay : pt.my) * H;
+            var dx = (axp - cx) * (1 - e), dy = (ayp - cy) * (1 - e);
+            pt.el.style.opacity = String(clamp01(local * 2.4) * fold);
+            pt.el.style.transform = "translate3d(calc(-50% + " + dx.toFixed(1) + "px), calc(-50% + " + dy.toFixed(1) + "px), " + Math.round(140 * (1 - e)) + "px) rotateY(" + Math.round(16 * (1 - e)) + "deg) scale(" + (0.3 + 0.7 * e).toFixed(3) + ")";
+            var ex = cx + dx, ey = cy + dy;
+            var len = Math.sqrt((ex - axp) * (ex - axp) + (ey - ayp) * (ey - ayp));
+            pt.line.setAttribute("x1", axp.toFixed(1)); pt.line.setAttribute("y1", ayp.toFixed(1));
+            pt.line.setAttribute("x2", ex.toFixed(1)); pt.line.setAttribute("y2", ey.toFixed(1));
+            pt.line.setAttribute("stroke-dasharray", len.toFixed(1));
+            pt.line.setAttribute("stroke-dashoffset", (len * (1 - e)).toFixed(1));
+            pt.line.setAttribute("stroke-opacity", String(0.55 * e));
+            pt.dot.setAttribute("cx", axp.toFixed(1)); pt.dot.setAttribute("cy", ayp.toFixed(1));
+            pt.dot.setAttribute("fill-opacity", String(e));
           });
-          var settle = lpSum / rlabelFly.length;
-          var ef = out * (1 - settle);
           if(rebuildImg){
             rebuildImg.style.transform = "scale(" + (1.16 - 0.13 * ef).toFixed(3) + ") rotate(" + (-1.2 * ef).toFixed(2) + "deg)";
             rebuildImg.style.filter = "brightness(" + (1 - 0.22 * ef).toFixed(3) + ")";
           }
-          if(landed !== rebuildLanded){
-            rebuildLanded = landed;
-            if(rebuildCount){ rebuildCount.innerHTML = "Parts landed — <b>" + landed + " / 8</b>"; }
-          }
         }
         if(reduceMotion){
-          /* Final state, no motion: whole bike, all eight labels
-             landed, leader lines hidden (CSS hides .xlines). */
-          rlabels.forEach(function(lb){ lb.style.opacity = "1"; lb.style.transform = ""; });
-          if(rebuildCount){ rebuildCount.innerHTML = "Parts landed — <b>8 / 8</b>"; }
+          /* Final state, no motion: whole bike, all six chips at
+             their slots, leader lines hidden (CSS hides .xlines). */
+          xparts.forEach(function(pt){ pt.el.style.opacity = "1"; pt.el.style.transform = ""; });
         } else {
           /* The permanent frame loop: the scrub's only required
              driver. Backup drivers call the same rect-based update
-             directly on any event that can move the runway. */
+             directly on any event that can move the runway. Chip
+             centres are re-cached whenever layout can change. */
+          cacheChipCentres();
           (function frameLoop(){
             updateExplode();
             window.requestAnimationFrame(frameLoop);
           })();
-          window.addEventListener("resize", updateExplode);
-          window.addEventListener("orientationchange", updateExplode);
-          window.addEventListener("load", updateExplode);
+          window.addEventListener("resize", function(){ cacheChipCentres(); updateExplode(); });
+          window.addEventListener("orientationchange", function(){ cacheChipCentres(); updateExplode(); });
+          window.addEventListener("load", function(){ cacheChipCentres(); updateExplode(); });
+          if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ cacheChipCentres(); updateExplode(); }); }
           document.addEventListener("scroll", updateExplode, { capture: true, passive: true });
           if(window.visualViewport){
             window.visualViewport.addEventListener("resize", updateExplode);
